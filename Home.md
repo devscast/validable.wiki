@@ -12,22 +12,11 @@ By default we have two validables
 val nameField = remember { NotEmptyValidable() }  
 ```  
   
-You can also use a delegate  
-  
-```kotlin  
-val nameField by validableNotEmpty()  
-```  
-  
 **Email**  
   
 ```kotlin  
 val emailField = remember { EmailValidable() }  
 ```  
-or  
-  
-```kotlin  
-val emailField by validableEmail()  
-```
 
 ### Validable properties  
 
